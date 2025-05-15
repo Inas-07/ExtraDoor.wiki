@@ -3,6 +3,9 @@
 * By `blocked`, it means the 2 adjacent zones are not connected, but there's a blocked plug / gate between them.
 * You'll need to ensure this. Otherwise, LevelGen will cry.
 
+# Correct the generated `Template.json`
+
+In the generated template file, look for `CustomText: null`, and replace `null` with 0, empty string or an actual message string.
 
 # Template With detailed explanation:
 ```
