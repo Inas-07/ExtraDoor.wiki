@@ -36,8 +36,10 @@ In the generated template file, look for `CustomText: null`, and replace `null` 
                 "LocalIndex": "Zone_3",
                 "AreaIndex": 0
             },
+
+            // Door setting,
+            // Mostly same as in LevelLayoutDataBlock
             "Setting": {
-                // same as in LevelLayoutDataBlock
                 "EventsOnEnter": [],
                 "EventsOnApproachDoor": [],
                 "EventsOnUnlockDoor": [],
