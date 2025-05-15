@@ -18,6 +18,9 @@ In the generated template file, look for `CustomText: null`, and replace `null` 
             // name of the door, used to interact via warden event
             "WorldEventObjectFilter": "FC1", 
             "DimensionIndex": "Reality",
+
+            // Specify where you want to add the new door,
+            // Door direction: From -> To
             "From": {
                 "Layer": "MainLayer",
                 "LocalIndex": "Zone_2",
