@@ -1,7 +1,7 @@
 # Things to note before you start
 * Door could only be placed at `blocked` plug / gate.
->  By `blocked`, it means the 2 adjacent zones are not connected, but there's a blocked plug / gate between them.
->  You'll need to ensure this. Otherwise, LevelGen will cry.
+  * By `blocked`, it means the 2 adjacent zones are not connected, but there's a blocked plug / gate between them.
+  * You'll need to ensure this. Otherwise, LevelGen will cry.
 * To interact with (open, close, unlock, lock) door added by this plugin, use warden events at the bottom of this page.
 
 
