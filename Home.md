@@ -1,3 +1,9 @@
+# Things to note before you start
+* Doors could only be placed at `blocked` plug / gate.
+* By `blocked`, it means the 2 adjacent zones are not connected, but there's a blocked plug / gate between them.
+* You'll need to ensure this. Otherwise, LevelGen will cry.
+
+
 # Template With detailed explanation:
 ```
 {
