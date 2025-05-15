@@ -1,0 +1,73 @@
+Template With detailed explanation:
+```
+{
+    "MainLevelLayout": 0,
+    "Definitions": [
+        {
+            // name of the door, used to interact via warden event
+            "WorldEventObjectFilter": "FC1", 
+            "DimensionIndex": "Reality",
+            "From": {
+                "Layer": "MainLayer",
+                "LocalIndex": "Zone_2",
+                "AreaIndex": 0 // 0 -> area_a, 1 -> area_b etc...
+            },
+
+            // if there're multiple doors (either built or blocked) connecting the 2 areas, 
+            // you'll need to specify which door exactly you want to setup as door.
+            // You'll need to do some trial-and-error to find the door you want to setup
+            "FromDoorIndex": 0,
+            "To": {
+                "Layer": "MainLayer",
+                "LocalIndex": "Zone_3",
+                "AreaIndex": 0
+            },
+            "Setting": {
+                // same as in LevelLayoutDataBlock
+                "EventsOnEnter": [],
+                "EventsOnApproachDoor": [],
+                "EventsOnUnlockDoor": [],
+                "EventsOnOpenDoor": [],
+                "EventsOnDoorScanStart": [],
+                "EventsOnDoorScanDone": [],
+                "ProgressionPuzzleToEnter": {
+                    "PuzzleType": 3,
+                    "CustomText": "HEllO IM LOCKED",
+                    "PlacementCount": 1,
+                    "ZonePlacementData": [
+                        {
+                            // Yes, you can place keycard across dimension / layer
+                            "DimensionIndex": "Reality",
+                            "LayerType": "MainLayer",
+                            "LocalIndex": "Zone_0",
+                            "Weights": {
+                                "Start": 0,
+                                "Middle": 1,
+                                "End": 0
+                            }
+                        }
+                    ]
+                },
+                "ChainedPuzzleToEnter": 14,
+                "IsCheckpointDoor": false,
+                "PlayScannerVoiceAudio": true,
+
+                // Acceptable value:
+                // Security: normal sec-door
+                // Apex: apex door
+                // Bulkhead: old bulkhead door (as in pre-R6)
+                // Bulkhead_Main: new main bulkhead door introduced in R6
+                "SecurityGateToEnter": "Bulkhead",
+                
+                // bloody door setting
+                "ActiveEnemyWave": {
+                    "HasActiveEnemyWave": true,
+                    "EnemyGroupInfrontOfDoor": 31,
+                    "EnemyGroupInArea": 32,
+                    "EnemyGroupsInArea": 1
+                }
+            }
+        }
+    ]
+}
+```
