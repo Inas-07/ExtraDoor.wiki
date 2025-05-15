@@ -1,4 +1,4 @@
-Template With detailed explanation:
+# Template With detailed explanation:
 ```
 {
     "MainLevelLayout": 0,
@@ -70,4 +70,16 @@ Template With detailed explanation:
         }
     ]
 }
+```
+
+# Warden events to interact with the door
+```
+{
+  // 900 - open 
+  // 901 - unlock
+  // 902 - close
+  // 903 - lock
+  "Type": 900, 
+  "WorldEventObjectFilter": "FC-1" // name of the door
+} 
 ```
