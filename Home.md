@@ -75,6 +75,7 @@
 # Warden events to interact with the door
 ```
 {
+  // Acceptable value of "Type"
   // 900 - open 
   // 901 - unlock
   // 902 - close
