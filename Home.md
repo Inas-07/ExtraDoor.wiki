@@ -15,7 +15,8 @@ In the generated template file, look for `CustomText: null`, and replace `null` 
     "MainLevelLayout": 0,
     "Definitions": [
         {
-            // name of the door, used to interact via warden event
+            // Name of the door, used to interact via warden event
+            // Make sure each added door has a unique name
             "WorldEventObjectFilter": "FC1", 
             "DimensionIndex": "Reality",
 
