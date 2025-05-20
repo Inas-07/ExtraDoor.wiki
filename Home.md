@@ -10,7 +10,6 @@
 
 Make sure the following fields (gate-related prefab) are not empty.
 ```
-
 "SmallSecurityGates": [],
 "SmallApexGates": [],
 "SmallBulkheadGates": [],
