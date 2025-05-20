@@ -11,12 +11,12 @@ To interact with (open, close, unlock, lock) door added by this plugin, use ward
 
 ## Setup your `ComplexResourceSetDatablock` properly
 
-Make sure the following fields (gate-related prefab) are not empty.
+Make sure the following fields (gate-related prefab) are field with proper value (you could just copy-paste from other dbs).
 ```
-"SmallSecurityGates": [],
-"SmallApexGates": [],
-"SmallBulkheadGates": [],
-"SmallMainPathBulkheadGates": [],
+"SmallSecurityGates": [...],
+"SmallApexGates": [...],
+"SmallBulkheadGates": [...],
+"SmallMainPathBulkheadGates": [...],
 
 // and similar fields for Medium, Large gate
 ```
